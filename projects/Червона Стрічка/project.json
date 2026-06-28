@@ -1,0 +1,19 @@
+{
+    "id": "20260627_144212",
+    "title": "Червона Стрічка",
+    "artist": "",
+    "status": "prompts_ready",
+    "created": "2026-06-27T14:42:12.336320",
+    "version": 1,
+    "generator": "",
+    "style": "",
+    "language": "uk",
+    "duration": 156.72,
+    "updated": "2026-06-27T19:38:12",
+    "pipeline": {
+        "transcribed": true,
+        "analyzed": true,
+        "storyboard": true,
+        "prompts": true
+    }
+}

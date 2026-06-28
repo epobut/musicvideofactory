@@ -1,0 +1,25 @@
+{
+    "characters": {
+        "narrator": {
+            "name": "The Narrator",
+            "visual_description": "A person of contemplative and expressive demeanor, often seen in silhouette or close-up, conveying a range of emotions from pensive longing to resolute certainty and joyful freedom. Their presence is defined by their internal journey and emotional shifts, rather than specific physical attributes. They are capable of both quiet introspection and powerful, uninhibited expression.",
+            "face": "Expressive, capable of conveying deep thought, pensive longing, serene understanding, intense passion, and a peaceful, knowing smile. Features are often highlighted through profile shots, silhouettes, or intimate close-ups, emphasizing emotional depth and vulnerability. Their gaze can be direct and unwavering.",
+            "hair": "Not explicitly detailed, often seen in silhouette or under varying light conditions, suggesting a natural and unstyled appearance that does not distract from facial expressions.",
+            "body": "Appears to be of average build. Posture shifts significantly to reflect emotional state: from quiet, thoughtful stillness (e.g., hands resting on a window, looking down) to firm, resolute stances (e.g., arms spread wide, standing firm) and energetic, carefree movements (e.g., dancing, running, embracing).",
+            "clothing": "Not explicitly detailed, but implied to be understated and functional, allowing the focus to remain on their emotional state and movements. Adaptable to various settings from intimate personal spaces to bustling city streets and dramatic landscapes.",
+            "style_notes": "The character's visual identity is heavily influenced by lighting, camera angles, and emotional performance. Emphasis is on internal experience made visible through subtle expressions and body language. Gender is implied male through interaction with 'The Beloved'."
+        },
+        "beloved_woman": {
+            "name": "The Beloved",
+            "visual_description": "A woman characterized by her radiant joy, warmth, and capacity for deep connection. Her presence evokes happiness, tenderness, and intimacy. She is seen laughing freely, sharing profound moments of affection, and expressing unadulterated, carefree joy.",
+            "face": "Smiling, genuine, and capable of unrestrained laughter. Her features are soft, often illuminated by warm, natural light, conveying happiness, tenderness, and intimacy. Close-ups highlight her lips, flushed cheeks, and expressions of awe, contentment, and deep affection.",
+            "hair": "Flowing, often seen with soft sunlight and a gentle breeze, suggesting a natural, effortless, and perhaps slightly long style that moves freely with her expressions and movements.",
+            "body": "Not explicitly detailed, but her movements are light, free, and expressive, whether in moments of laughter, intimate embrace, or joyful celebration (dancing, running). Her form conveys a sense of lightness and vitality.",
+            "clothing": "Not explicitly detailed, but implied to be soft, comfortable, and complementary to her natural and joyful demeanor. Suitable for both intimate, softly lit spaces and open, bright, liberating environments.",
+            "style_notes": "Emphasize warmth, natural beauty, and emotional openness. Lighting is crucial to highlight her radiant and tender qualities, particularly in flashbacks and intimate scenes. Her visual presence is consistently associated with happiness and love."
+        }
+    },
+    "generator": "gemini-2.5-flash",
+    "project": "Поцілунок",
+    "version": 1
+}

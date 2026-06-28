@@ -1,0 +1,8 @@
+{
+    "engine": "faster-whisper",
+    "model": "medium",
+    "language": "uk",
+    "duration": 142.12,
+    "processed_seconds": 164.12,
+    "created": "2026-06-27 14:59:41"
+}

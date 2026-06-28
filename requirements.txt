@@ -1,0 +1,9 @@
+openai
+anthropic
+python-dotenv
+ffmpeg-python
+pysrt
+tqdm
+Pillow
+
+faster-whisper
